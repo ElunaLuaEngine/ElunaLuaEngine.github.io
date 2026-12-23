@@ -1,1 +1,1 @@
-document.write("06/07/2026");
+document.write("23/12/2026");
